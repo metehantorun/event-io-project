@@ -1,0 +1,13 @@
+# Derlenmiş binary
+chat_server
+
+# Ara derleme çıktıları
+*.o
+
+# Çalışma zamanı log dosyası
+server.log
+
+# Editör/IDE dosyaları
+.vscode/
+*.swp
+*.swo
